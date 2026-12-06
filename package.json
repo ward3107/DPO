@@ -8,7 +8,7 @@
     "ci": "npm run check && npm test"
   },
   "devDependencies": {
-    "playwright": "1.65.1"
+    "playwright": "1.65.2"
   },
   "engines": {
     "node": ">=24"
